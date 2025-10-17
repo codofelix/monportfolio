@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compétences - SOUMALEKE Bignon Junior Pérède</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header>
+      <div class="container">
+        <div class="logo">SOUMALEKE</div>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="competences.html" class="active">Compétences</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="theme-toggle">🌙</div>
+        <div class="menu-btn">☰</div>
+      </div>
+    </header>
+
+    <!-- ===== SECTION COMPÉTENCES ===== -->
+    <section class="hero" style="padding-top: 140px;">
+      <div class="hero-text">
+        <h1>Mes <span>Compétences</span></h1>
+        <ul>
+          <li>🎯 Élaboration de stratégies de communication digitale</li>
+          <li>🖋️ Création de contenus adaptés à chaque plateforme (texte, image, vidéo, carrousel, reels)</li>
+          <li>💬 Gestion et animation de communautés</li>
+          <li>📅 Planification éditoriale cohérente et engageante</li>
+          <li>📊 Analyse de performance et reporting (insights, statistiques, optimisation)</li>
+          <li>🚀 Mise en place de campagnes publicitaires ciblées</li>
+          <li>🌐 Maîtrise des plateformes : Facebook, Instagram, TikTok, LinkedIn, WhatsApp Business</li>
+        </ul>
+
+        <h2 style="margin-top: 40px;">Mon <span>Processus de travail</span></h2>
+        <ol>
+          <li><strong>1. Analyse et compréhension des besoins :</strong> j’écoute, j’observe et je définis les objectifs de communication avec précision.</li>
+          <li><strong>2. Conception stratégique :</strong> je propose une ligne éditoriale claire, des formats adaptés et une fréquence de publication optimale.</li>
+          <li><strong>3. Création de contenu :</strong> j’élabore des textes engageants, visuels cohérents et contenus authentiques.</li>
+          <li><strong>4. Planification et animation :</strong> je publie stratégiquement et j’interagis avec la communauté pour renforcer la relation.</li>
+          <li><strong>5. Analyse et amélioration continue :</strong> je mesure les performances, j’analyse les résultats et j’ajuste les stratégies pour de meilleurs rendements.</li>
+        </ol>
+
+        <div class="cta" style="margin-top: 30px;">
+          <a href="projets.html" class="btn">Voir mes projets</a>
+          <a href="contact.html" class="btn-outline">Me contacter</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <p>© 2025 SOUMALEKE Bignon Junior Pérède | Community Manager</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

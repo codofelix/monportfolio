@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - SOUMALEKE Bignon Junior Pérède</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .contact-section {
+        padding: 160px 8% 60px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .contact-section h1 {
+        color: var(--blue);
+        margin-bottom: 20px;
+        text-align: center;
+      }
+
+      .contact-section form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .contact-section input,
+      .contact-section textarea {
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+      }
+
+      .contact-section button {
+        padding: 12px;
+        border-radius: 8px;
+        border: none;
+        background: var(--blue);
+        color: #fff;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .contact-section button:hover {
+        background: var(--blue-dark);
+      }
+
+      .contact-info {
+        text-align: center;
+        font-size: 16px;
+      }
+
+      .contact-info a {
+        color: var(--blue);
+        font-weight: bold;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header>
+      <div class="container">
+        <div class="logo">SOUMALEKE</div>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="theme-toggle">🌙</div>
+        <div class="menu-btn">☰</div>
+      </div>
+    </header>
+
+    <!-- ===== SECTION CONTACT ===== -->
+    <section class="contact-section">
+      <h1>Contactez-moi</h1>
+      <form
+        action="mailto:0158058094@whatsapp.com"
+        method="POST"
+        enctype="text/plain"
+      >
+        <input type="text" name="name" placeholder="Votre nom" required />
+        <input type="email" name="email" placeholder="Votre email" required />
+        <textarea
+          name="message"
+          rows="6"
+          placeholder="Votre message"
+          required
+        ></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+
+      <div class="contact-info">
+        <p>Ou contactez-moi directement via WhatsApp en cliquant ⬇⬇ :</p>
+        <p><a href="https://wa.me/2290158058094" target="_blank">0158058094</a></p>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <p>© 2025 SOUMALEKE Bignon Junior Pérède | Community Manager</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

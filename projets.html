@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projets & Expériences - SOUMALEKE Bignon Junior Pérède</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+        padding: 160px 8% 60px;
+      }
+
+      .project-card {
+        background: var(--card);
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        padding: 25px;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+
+      .project-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+      }
+
+      .project-card h3 {
+        color: var(--blue);
+        margin-bottom: 10px;
+      }
+
+      .project-card p {
+        margin-bottom: 8px;
+      }
+
+      .project-card strong {
+        color: var(--blue-dark);
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header>
+      <div class="container">
+        <div class="logo">SOUMALEKE</div>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="projets.html" class="active">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="theme-toggle">🌙</div>
+        <div class="menu-btn">☰</div>
+      </div>
+    </header>
+
+    <!-- ===== SECTION PROJETS ===== -->
+    <section class="projects">
+      <!-- Projet 1 -->
+      <div class="project-card">
+        <h3>Association Sassiara (2025 - Présent)</h3>
+        <p><strong>Poste :</strong> Charger de la communication</p>
+        <p><strong>Actions :</strong> Élaboration d’une ligne éditoriale culturelle, création de visuels et storytelling autour des événements artistiques</p>
+        <p><strong>Résultats :</strong> +40 % d’engagement en 2 mois, +300 abonnés organiques, relance réussie de la communauté</p>
+      </div>
+
+      <!-- Projet 2 -->
+      <div class="project-card">
+        <h3>Espoir ABOGOURIN (2025-Présent)</h3>
+        <p><strong>Poste :</strong> Community Manager</p>
+        <p><strong>Actions :</strong> Rebranding complet de la marque personnelle, élaboration et mise en œuvre de la stratégie digitale autour du lancement d’un livre.</p>
+        <p><strong>Résultats :</strong> Communication événementielle réussie avec un fort engagement communautaire.</p>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <p>© 2025 SOUMALEKE Bignon Junior Pérède | Community Manager</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
